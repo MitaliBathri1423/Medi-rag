@@ -1,0 +1,1592 @@
+[
+    {
+        "chunk_id": "sample_page_1_chunk_1",
+        "text": "and management for patients with hypertension A noncommunicable disease education manual for primary health care professionals and patients",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 1,
+            "section": "Diagnosis",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_3_chunk_2",
+        "text": "and management for patients with hypertension A noncommunicable disease education manual for primary health care professionals and patients",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 3,
+            "section": "Diagnosis",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_3",
+        "text": "The Noncommunicable Disease Education Manual for Primary Health Care Professionals and Patients results from the contributions and hard work of many people. Its development was led by Dr Hai-Rim Shin, Coordinator, and Dr Warrick Junsuk Kim, Medical Officer, of the Noncommunicable Diseases and Health Promotion unit at the WHO Regional Office for the Western Pacific (WHO/WPRO/NCD) in Manila, Philippines.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_4",
+        "text": "WHO graciously acknowledges the intellectual contributions of Dr Jung-jin Cho, Co-director, Community-based Primary Care Project Committee and Professor, Department of Family Medicine, Hallym University Sacred Heart Dongtan Hospital, Republic of Korea; Dr Hyejin Lee, Volunteer, WHO/WPRO/NCD (currently PhD candidate, Department of Family Medicine, Seoul National University, Republic of Korea); Ms Saki Narita, Volunteer, WHO/WPRO/NCD (currently PhD candidate, Department of Global Health Policy, Graduate School of Medicine, University of Tokyo, Japan); and Mr Byung Ki Kwon, Technical Officer, WHO/WPRO/NCD (currently Director, Division of Health Promotion, Ministry of Health and Welfare, Republic of Korea). Many thanks to Dr Albert Domingo, Dr Sonia McCarthy, Ms Marie Clem Carlos, Dr Katrin Engelhardt, Mr Kelvin Khow Chuan Heng and Dr Roberto Andres Ruiz from the WHO Regional Office for the Western Pacific and Dr Ma.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_5",
+        "text": "Charina Benedicto, Physician-in-Charge, Bagong Barangay Health Center & Lying-in Clinic, Pandacan, Manila, Philippines for reviewing the draft publication. Financial support for this publication was received from the Korea Centers for Disease Control and Prevention, Republic of Korea.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_6",
+        "text": "No conflict of interest was declared.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 4,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_7",
+        "text": "This is a translation of a manual published by the Ministry of Health and Welfare and Community-based Primary Care Project Committee in the Republic of Korea. Some of the content has been adapted, with permission, to align with current WHO recommendations and policies. However, the views expressed in the manual do not necessarily reflect the policies of the World Health Organization.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 5,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_8",
+        "text": "The source publication was developed under the leadership of Dr Jung-jin Cho (also mentioned above); Mr Hyunjun Kim, Co-director, Community-based Primary Care Project Committee and Director General, Bureau of Health Policy, Ministry of Health and Welfare, Republic of Korea; and Dr Sunghoon Jung, Deputy Director, Division of Health Policy, Ministry of Health and Welfare, Republic of Korea. All illustrations were provided by the source publication. Photo credits ©WHO: pages 5, 6, 23-24 ©Shutterstock: pages 3, 4, 9, 10, 13-16, 21-28",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "Unsectioned",
+            "chunk_index": 6,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.22579671442508698
+        }
+    },
+    {
+        "chunk_id": "sample_page_4_chunk_9",
+        "text": "Some rights reserved. This work is available under the CC BY-NC-SA 3.0 IGO licence.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 4,
+            "section": "© World Health Organization 2017",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_5_chunk_10",
+        "text": "Noncommunicable disease education manual for primary health care professionals and patients Quit smoking",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 5,
+            "section": "Unsectioned",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_5_chunk_11",
+        "text": "Prevention and management of diabetes",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 5,
+            "section": "Part 3",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_5_chunk_12",
+        "text": "Diagnosis and management Healthy lifestyles Healthy eating habits 1 Healthy eating habits 2 Taking care of yourself in daily life Physical activity Complication prevention Prevention and management of hypertension",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 5,
+            "section": "Module 7",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_5_chunk_13",
+        "text": "Diagnosis and management Healthy lifestyles Healthy eating habits Low-salt diet Medication and management of associated diseases Physical activity Complication prevention",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 5,
+            "section": "Module 7",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_14",
+        "text": "How to use this manual This book is one of fifteen modules of the “Noncommunicable disease education manual for primary health care professionals and patients”. This manual is intended to provide health information on the prevention and control of hypertension and diabetes. This will be used in the form of a flip chart for health professionals to educate their patients with either hypertension or diabetes.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "Unsectioned",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_15",
+        "text": "11 Diagnosis and management for patients with hypertension Blood pressure target *Age more than 80: blood pressure to be controlled below 150/90 mmHg Systolic blood pressure Diastolic blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_16",
+        "text": "140 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "Under",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_17",
+        "text": "90 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "Under",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_18",
+        "text": "12 Diagnosis and management for patients with hypertension • Blood pressure below 140/90 mmHg is generally advised to prevent complications. • However, blood pressure targets can be adjusted according to age, number and type of risk factors, and associated diseases. • Therefore, if you have hypertension, you should consult your physician to set a target after evaluating your current health status and risk factors. Patient education Target blood pressure • According to the Eighth Joint National Committee (JNC8), those over age 80 are advised that their target blood pressure should be below 150/90 mmHg. • Target blood pressure should be below 140/90 mmHg for hypertension combined with cerebrovascular disease and atherosclerosis. • For those under age 80 maintain below 140/90 mmHg; those over age 80 maintain below 150/90 mmHg.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_19",
+        "text": "James, Paul A., et al. 2014 evidence-based guideline for the management of high blood pressure in adults: report from the panel members appointed to the Eighth Joint National Committee (JNC 8). JAMA, 2014, 311.5: 507-520.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20814821124076843
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_20",
+        "text": "Professional information Blood pressure target *Age more than 80: blood pressure to be controlled below 150/90 mmHg Systolic blood pressure Diastolic blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20814821124076843
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_21",
+        "text": "140 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "Under",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_22",
+        "text": "90 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "Under",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_23",
+        "text": "On one side of the flip chart is the ‘For patients’ page. This side has simple images and key messages that are easy to understand. However, health professionals may need to provide education for patients to fully understand the content.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_24",
+        "text": "On the other side of the flip chart is the ‘For physicians’ page. This side includes information that the health professional can read out to the patient during counselling. Professional information is also provided for further understanding. A small image of the ‘For patients’ side is included so that the health professional is aware of what the patient is looking at.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2049970030784607
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_25",
+        "text": "This publication is intended to serve as a template to be adapted to national context. Images and graphs that have been watermarked should be replaced with images or graphs that represent the national situation.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2049970030784607
+        }
+    },
+    {
+        "chunk_id": "sample_page_6_chunk_26",
+        "text": "If assistance is required, or if you have any questions related to the publication, please contact the Noncommunicable Diseases and Health Promotion unit at WHO Regional Office for the Western Pacific (wproncd@who.int).",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 6,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2049970030784607
+        }
+    },
+    {
+        "chunk_id": "sample_page_7_chunk_27",
+        "text": "Table of contents",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 7,
+            "section": "Unsectioned",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_7_chunk_28",
+        "text": "Diagnosis and management for patients with hypertension Blood pressure Diagnostic criteria of hypertension Symptoms of hypertension Risk factors of hypertension Importance of blood pressure control: complication prevention Blood pressure target Managing hypertension Healthy lifestyles Healthy lifestyles: physical activity Healthy lifestyles: quit smoking Healthy lifestyles: reducing harmful use of alcohol Benefits of healthy lifestyles Measuring your blood pressure Drug therapy Take-home message 1 3 5 7 9 11 13 15 17 19 21 23 25 27 29",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 7,
+            "section": "Module 1",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_8_chunk_29",
+        "text": "1 Diagnosis and management for patients with hypertension Blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 8,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_8_chunk_30",
+        "text": "blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 8,
+            "section": "Systolic",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_8_chunk_31",
+        "text": "blood pressure When the heart contracts to export blood When the heart relaxes to import blood 120/80 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 8,
+            "section": "Diastolic",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_32",
+        "text": "2 Diagnosis and management for patients with hypertension Patient education • Blood pressure is the force of blood against the walls of arteries. • Systolic blood pressure can be measured when the blood is exported by contraction of the heart. • Diastolic blood pressure can be measured when the heart relaxes to import blood.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_33",
+        "text": "National Institutes of Health, and National Heart, Lung, and Blood Institute. Your guide to lowering blood pressure.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "REFERENCES:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20550933480262756
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_34",
+        "text": "NIH publication, 2003, 03-5232. Weber, Michael A., et al.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "REFERENCES:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20550933480262756
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_35",
+        "text": "Clinical practice guidelines for the management of hypertension in the community. The Journal of Clinical Hypertension, 2014, 16.1: 14-26. Blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "REFERENCES:",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20550933480262756
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_36",
+        "text": "blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "Systolic",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_9_chunk_37",
+        "text": "blood pressure When the heart contracts to export blood When the heart relaxes to import blood 120/80 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 9,
+            "section": "Diastolic",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_10_chunk_38",
+        "text": "3 Diagnosis and management for patients with hypertension A standard way to measure blood pressure is to take the average of more than two measurements in separate visits. • Systolic: 120–139 mmHg • Diastolic: 80–89 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 10,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_10_chunk_39",
+        "text": "Normal blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 10,
+            "section": "Prehypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_10_chunk_40",
+        "text": "stage 1",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 10,
+            "section": "Hypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_10_chunk_41",
+        "text": "stage 2 • Systolic: 140–159 mmHg • Diastolic: 90–99 mmHg • Systolic: ≥160 mmHg • Diastolic: ≥100 mmHg Diagnostic criteria of hypertension",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 10,
+            "section": "Hypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_42",
+        "text": "4 Diagnosis and management for patients with hypertension Patient education • Hypertension is diagnosed when the average systolic blood pressure is 140 mmHg or higher, or when the average diastolic blood pressure is 90 mmHg or higher, taken on two or more separate days. • Systolic and diastolic blood pressure of less than 120 mmHg and 80 mmHg, respectively, is considered normal. • Most people who think that their blood pressure is low actually have normal blood pressure.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_43",
+        "text": "Weber, Michael A., et al.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20580387115478516
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_44",
+        "text": "Clinical practice guidelines for the management of hypertension in the community. The Journal of Clinical Hypertension, 2014, 16.1: 14-26. Diagnostic criteria of hypertension A standard way to measure blood pressure is to take the average of more than two measurements in separate visits. • Systolic: 120–139 mmHg • Diastolic: 80–89 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20580387115478516
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_45",
+        "text": "Normal blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "Prehypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_46",
+        "text": "stage 1",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "Hypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_11_chunk_47",
+        "text": "stage 2 • Systolic: 140–159 mmHg • Diastolic: 90–99 mmHg • Systolic: ≥160 mmHg • Diastolic: ≥100 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 11,
+            "section": "Hypertension",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_12_chunk_48",
+        "text": "5 Diagnosis and management for patients with hypertension Symptoms of hypertension People with high blood pressure most of the time",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 12,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_12_chunk_49",
+        "text": "Possible symptoms include: headache palpitation excess sweating",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 12,
+            "section": "DO NOT HAVE ANY SYMPTOMS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_13_chunk_50",
+        "text": "6 Diagnosis and management for patients with hypertension Patient education Professional information • Most people think of a stiff neck, headache, or dizziness as common symptoms of hypertension. • However, most patients with hypertension have no symptoms unless their blood pressure is very high. • As such, patients are tempted to skip their regular check-ups or even their medication because they lack symptoMs. • However, untreated hypertension with no symptoms can cause stroke, heart failure, myocardial infarction, or even death. • This is why hypertension is called a “silent killer” because it can end your life suddenly without warning signs. • It should be emphasized that most patients have no symptoMs. • Secondary hypertension caused by phaeochromocytoma or Cushing’s syndrome can be symptomatic.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 13,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_13_chunk_51",
+        "text": "Evidence-based recommendations for hypertension in primary care. Korean Medical Guideline Information Center. 2014 . (http://www.guideline.or.kr, accessed 28 September 2016).",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 13,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2293315827846527
+        }
+    },
+    {
+        "chunk_id": "sample_page_13_chunk_52",
+        "text": "Symptoms of hypertension People with high blood pressure most of the time",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 13,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2293315827846527
+        }
+    },
+    {
+        "chunk_id": "sample_page_13_chunk_53",
+        "text": "Possible symptoms include: headache palpitation excess sweating",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 13,
+            "section": "DO NOT HAVE ANY SYMPTOMS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_54",
+        "text": "7 Diagnosis and management for patients with hypertension Risk factors of hypertension",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_55",
+        "text": "factors +",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Genetic",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_56",
+        "text": "factors",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Environmental",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_57",
+        "text": "history",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Family",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_58",
+        "text": "inactivity",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Physical",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_59",
+        "text": "obesity",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Overweight/",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_60",
+        "text": "High salt intake Lack of potassium intake Older age Tobacco use",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Stress",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_14_chunk_61",
+        "text": "Harmful use of alcohol",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 14,
+            "section": "Diabetes",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_62",
+        "text": "8 Diagnosis and management for patients with hypertension Patient education • Risk factors of hypertension are: advanced age, genetic link (family history), obesity or overweight, high salt intake, harmful use of alcohol, tobacco use, physical inactivity, lack of potassium intake, diabetes and dyslipidaemia. • If you have any associated conditions, such as diabetes, the risk of hypertension is even higher. • To prevent hypertension, manage your modifiable risk factors by adopting a healthy lifestyle (weight control, increasing physical activity, eating less salt, quitting smoking, consuming less alcohol, or managing emotional stress). • Black - modifiable risk factors • Red - non-modifiable risk factors",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_63",
+        "text": "Mayo Clinic. 2016. (http://www.mayoclinic.com, accessed 28 September 2016). Professional information Risk factors of hypertension Genetic factors + Environmental factors",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_64",
+        "text": "history",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "Family",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_65",
+        "text": "inactivity",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "Physical",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_66",
+        "text": "obesity",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "Overweight/",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_67",
+        "text": "High salt intake Lack of potassium intake Older age Tobacco use",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "Stress",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_15_chunk_68",
+        "text": "Harmful use of alcohol,",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 15,
+            "section": "Diabetes",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_16_chunk_69",
+        "text": "9 Diagnosis and management for patients with hypertension Importance of blood pressure control: complication prevention By controlling blood pressure: stroke by 30% myocardial infarction by 25% chronic kidney diseases by 23% Cut the risk of",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 16,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_17_chunk_70",
+        "text": "10 Diagnosis and management for patients with hypertension Patient education • Patients with hypertension often skip their medication or regular check-ups because they have no symptoMs. If hypertension is neglected, it can lead to more severe diseases or complications, such as stroke, myocardial infarction and chronic kidney disease. • Continuous blood pressure control is recommended to prevent these complications.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 17,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_17_chunk_71",
+        "text": "Hypertension basic theory course.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 17,
+            "section": "REFERENCES:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.21759434044361115
+        }
+    },
+    {
+        "chunk_id": "sample_page_17_chunk_72",
+        "text": "Centers for Disease Control and Prevention, Republic of Korea. 2016.(http://www.kncd.org/down/sub09/01/9_1_1_1.pdf, accessed 28 September 2016). Haroun, Melanie K., et al. Risk factors for chronic kidney disease: a prospective study of 23,534 men and women in Washington County, Maryland. Journal of the American Society of Nephrology, 2003, 14.11: 2934-2941.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 17,
+            "section": "REFERENCES:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.21759434044361115
+        }
+    },
+    {
+        "chunk_id": "sample_page_17_chunk_73",
+        "text": "Importance of blood pressure control: complication prevention By controlling blood pressure: stroke by 30% myocardial infarction by 25% chronic kidney diseases by 23% Cut the risk of",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 17,
+            "section": "REFERENCES:",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.21759434044361115
+        }
+    },
+    {
+        "chunk_id": "sample_page_18_chunk_74",
+        "text": "11 Diagnosis and management for patients with hypertension Blood pressure target *Age more than 80: blood pressure to be controlled below 150/90 mmHg Systolic blood pressure Diastolic blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 18,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_18_chunk_75",
+        "text": "140 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 18,
+            "section": "Below",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_18_chunk_76",
+        "text": "90 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 18,
+            "section": "Below",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_19_chunk_77",
+        "text": "12 Diagnosis and management for patients with hypertension • Blood pressure below 140/90 mmHg is generally advised to prevent complications. • However, blood pressure targets can be adjusted according to age, number and type of risk factors, and associated diseases. • Therefore, if you have hypertension, you should consult your physician to set a target after evaluating your current health status and risk factors. Patient education Target blood pressure • According to the Eighth Joint National Committee (JNC8), those over age 80 are advised that their target blood pressure should be below 150/90 mmHg. • Target blood pressure should be below 140/90 mmHg for hypertension combined with cerebrovascular disease and atherosclerosis. • For those under age 80 maintain below 140/90 mmHg; those over age 80 maintain below 150/90 mmHg.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 19,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_19_chunk_78",
+        "text": "James, Paul A., et al. 2014 evidence-based guideline for the management of high blood pressure in adults: report from the panel members appointed to the Eighth Joint National Committee (JNC 8). JAMA, 2014, 311.5: 507-520.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 19,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20814821124076843
+        }
+    },
+    {
+        "chunk_id": "sample_page_19_chunk_79",
+        "text": "Professional information Blood pressure target *Age more than 80: blood pressure to be controlled below 150/90 mmHg Systolic blood pressure Diastolic blood pressure",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 19,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.20814821124076843
+        }
+    },
+    {
+        "chunk_id": "sample_page_19_chunk_80",
+        "text": "140 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 19,
+            "section": "Below",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_19_chunk_81",
+        "text": "90 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 19,
+            "section": "Below",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_20_chunk_82",
+        "text": "13 Diagnosis and management for patients with hypertension Managing hypertension",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 20,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_20_chunk_83",
+        "text": "lifestyle",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 20,
+            "section": "Healthy",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_21_chunk_84",
+        "text": "14 Diagnosis and management for patients with hypertension • There are two ways to manage hypertension: practicing a healthy lifestyle and taking your medication regularly. • The aim of a healthy lifestyle is to control risk factors such as tobacco use, harmful use of alcohol, physical inactivity and high salt intake. • If your blood pressure is very high, then your doctor may recommend that you start taking drugs right away, but you need to continue pursuing a healthy lifestyle. Patient education",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 21,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_21_chunk_85",
+        "text": "Weber, Michael A., et al.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 21,
+            "section": "REFERENCES:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2103506624698639
+        }
+    },
+    {
+        "chunk_id": "sample_page_21_chunk_86",
+        "text": "Clinical practice guidelines for the management of hypertension in the community. The Journal of Clinical Hypertension, 2014, 16.1: 14-26. James, Paul A., et al. 2014 Evidence-based guideline for the management of high blood pressure in adults: report from the panel members appointed to the Eighth Joint National Committee (JNC 8). JAMA, 2014, 311.5: 507-520.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 21,
+            "section": "REFERENCES:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2103506624698639
+        }
+    },
+    {
+        "chunk_id": "sample_page_21_chunk_87",
+        "text": "Managing hypertension",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 21,
+            "section": "REFERENCES:",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2103506624698639
+        }
+    },
+    {
+        "chunk_id": "sample_page_21_chunk_88",
+        "text": "lifestyle",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 21,
+            "section": "Healthy",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_22_chunk_89",
+        "text": "15 Diagnosis and management for patients with hypertension Healthy lifestyles Increase fruit and vegetable consumption Maintain healthy/ appropriate weight",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 22,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_22_chunk_90",
+        "text": "salt and fat intake",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 22,
+            "section": "Reduce",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_22_chunk_91",
+        "text": "examples of frequently consumed fruits and vegetables’",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 22,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_23_chunk_92",
+        "text": "16 Diagnosis and management for patients with hypertension • Managing your diet is very important in controlling hypertension. • It includes reducing salt, cholesterol and unsaturated fat intake and consuming adequate amounts of vegetables and fruit. • More specific nutrition information will be introduced in a separate section. Patient education • If a patient with hypertension eats food high in salt, the sodium in the salt increases blood volume, resulting in higher blood pressure. • It is very important to reduce salt – cutting salt intake from the estimated global level of 9–12 grams per day (g/day) to the recommended World Health Organization (WHO) maximum target of 5 g/day has demonstrated the potential to reduce the global cardiovascular disease rate by 17% and the global stroke rate by 23%.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 23,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_23_chunk_93",
+        "text": "World Health Organization. Salt matters for Pacific island countries: mobilizing for effective action to reduce population salt intake in the Pacific island countries.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 23,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.23617905378341675
+        }
+    },
+    {
+        "chunk_id": "sample_page_23_chunk_94",
+        "text": "2014. Professional information Increase fruit and vegetable consumption Maintain healthy/ appropriate weight",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 23,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.23617905378341675
+        }
+    },
+    {
+        "chunk_id": "sample_page_23_chunk_95",
+        "text": "salt and fat intake Healthy lifestyles",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 23,
+            "section": "Reduce",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_23_chunk_96",
+        "text": "examples of frequently consumed fruits and vegetables’",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 23,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_24_chunk_97",
+        "text": "17 Diagnosis and management for patients with hypertension Healthy lifestyles: physical activity Aerobic exercise is recommended more than 150 minutes a week, or 30 minutes a day, 5–7 days a week. * Combining muscle strengthening exercises are recommended.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 24,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_25_chunk_98",
+        "text": "18 Diagnosis and management for patients with hypertension • Physical activity directly reduces blood pressure, but it also has indirect effects through controlling body weight. • It also helps to manage emotional stress which is crucial in hypertension care. • However, you need to consult your doctor before initiating any new physical activity as it can transiently increase blood pressure or aggravate existing cardiac probleMs. • Aerobic exercises such as brisk walking are recommended for controlling blood pressure, and combined with muscle strengthening exercises, is even more beneficial. • It is recommended to exercise 5–7 times a week and more than 30 minutes each day. • WHO recommends more than 150 minutes of moderate intensity physical activity a week, which aligns with the advice of the American College of Sports Medicine. • The European Society of Cardiology recommends exercise five times weekly for 30 minutes at a time. • It has been proven that dividing exercise into bouts of",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 25,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_25_chunk_99",
+        "text": "at least 10 minutes is also effective.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 25,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 2,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_25_chunk_100",
+        "text": "World Health Organization. Global recommendations on physical activity for health. 2010.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 25,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.24398165941238403
+        }
+    },
+    {
+        "chunk_id": "sample_page_25_chunk_101",
+        "text": "Patient education Professional information Aerobic exercise is recommended more than 150 minutes a week, or 30 minutes a day, 5–7 days a week. * Combining muscle strengthening exercises are recommended.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 25,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.24398165941238403
+        }
+    },
+    {
+        "chunk_id": "sample_page_25_chunk_102",
+        "text": "Healthy lifestyles: physical activity",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 25,
+            "section": "Cycling",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_26_chunk_103",
+        "text": "19 Diagnosis and management for patients with hypertension Healthy lifestyles: quit smoking",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 26,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_27_chunk_104",
+        "text": "20 Diagnosis and management for patients with hypertension • Smoking is a risk factor for hypertension. • If you are currently a smoker, you are advised to quit. • There are numerous toxins in cigarettes which cause cancer, chronic obstructive pulmonary disease, cerebral ischaemia, myocardial ischaemia, or peripheral arterial diseases. • If you are ready to quit smoking, ask your doctor for advice. • If you have failed to quit smoking or are highly dependent on nicotine, you can consider starting drug therapy. • Quitting smoking can prevent 55% of myocardial ischaemia recurrence which is more effective than preventive drug therapy. • Smokers have 2.2 times the risk of death from stroke. Patient education",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 27,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_27_chunk_105",
+        "text": "Khang, Young-Ho, et al. Explaining age specific inequalities in mortality from all causes, cardiovascular disease and ischaemic heart disease among South Korean male public servants: relative and absolute perspectives. Heart, 2007. Weber, Michael A., et al.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 27,
+            "section": "REFERENCES:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2268693745136261
+        }
+    },
+    {
+        "chunk_id": "sample_page_27_chunk_106",
+        "text": "Clinical practice guidelines for the management of hypertension in the community. The Journal of Clinical Hypertension, 2014, 16.1: 14-26.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 27,
+            "section": "REFERENCES:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2268693745136261
+        }
+    },
+    {
+        "chunk_id": "sample_page_27_chunk_107",
+        "text": "Professional information Healthy lifestyles: quit smoking",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 27,
+            "section": "REFERENCES:",
+            "chunk_index": 3,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2268693745136261
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_108",
+        "text": "21 Diagnosis and management for patients with hypertension Healthy lifestyles: reducing harmful use of alcohol Maximum recommended daily amount of alcohol consumption",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_109",
+        "text": "2 glasses or less",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "Male:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_110",
+        "text": "1 glass or less 250 ml of beer 100 ml of wine 25 ml of whisky One “standard drink” = 10 grams of pure alcohol = =",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "Female:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_111",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_112",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_28_chunk_113",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 28,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_114",
+        "text": "22 Diagnosis and management for patients with hypertension • The recommended limit of alcohol consumption is half of that recommended for people without hypertension • For men, daily alcohol consumption should be less than two glasses of alcohol. • For women, consumption should be limited to under one glass per day. Professional information • Men are recommended to limit consumption to less than two drinks (20 grams) of alcohol and women less than one drink (10 grams) of alcohol per day. Patient education",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_115",
+        "text": "Weber, Michael A., et al. Clinical practice guidelines for the management of hypertension in the community. The Journal of Clinical Hypertension, 2014, 16.1: 14-26.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2389158010482788
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_116",
+        "text": "Healthy lifestyles: reducing harmful use of alcohol Maximum recommended daily amount of alcohol consumption",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2389158010482788
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_117",
+        "text": "2 glasses or less",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "Male:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_118",
+        "text": "1 glass or less 250 ml of beer 100 ml of wine 25 ml of whisky One “standard drink” = 10 grams of pure alcohol = =",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "Female:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_119",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_120",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_29_chunk_121",
+        "text": "examples of frequently consumed alcoholic beverage; also state name of alcohol and amount(ml) in one standard drink (10g)",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 29,
+            "section": "INSERT PHOTO:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_30_chunk_122",
+        "text": "23 Diagnosis and management for patients with hypertension Benefits of healthy lifestyles Salt intake reduction",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 30,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_30_chunk_123",
+        "text": "medication",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 30,
+            "section": "Daily",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_30_chunk_124",
+        "text": "activity 10 kg weight loss in obese person Avoid harmful use of alcohol",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 30,
+            "section": "Physical",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_30_chunk_125",
+        "text": "smoking overall cardiovascular risk reduction 2–8 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 30,
+            "section": "Quit",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_30_chunk_126",
+        "text": "target BP 4–9 mmHg 5–20 mmHg 2–4 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 30,
+            "section": "Maintain",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_127",
+        "text": "24 Diagnosis and management for patients with hypertension Patient education • Controlling high blood pressure involves not only drug therapy, but also practicing a healthy lifestyle. • Taking medication daily is key to maintaining stable blood pressure in the target range. • Healthy lifestyle including salt intake reduction, physical activity, weight control, lower alcohol consumption and eating more fruits and vegetables helps maintain or decrease blood pressure. • It is more effective if these lifestyle factors are controlled together. • Smokers can reduce overall cardiovascular disease risk if they quit smoking.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_128",
+        "text": "Chobanian, Aram V., et al. Seventh report of the joint national committee on prevention, detection, evaluation, and treatment of high blood pressure. Hypertension, 2003, 42.6: 1206-1252.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2019629180431366
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_129",
+        "text": "Benefits of healthy lifestyles Salt intake reduction",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2019629180431366
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_130",
+        "text": "medication",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "Daily",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_131",
+        "text": "activity 10 kg weight loss in obese person Avoid harmful use of alcohol",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "Physical",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_132",
+        "text": "smoking overall cardiovascular risk reduction 2–8 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "Quit",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_31_chunk_133",
+        "text": "target BP 4–9 mmHg 5–20 mmHg 2–4 mmHg",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 31,
+            "section": "Maintain",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_32_chunk_134",
+        "text": "25 Diagnosis and management for patients with hypertension Measuring your blood pressure • Avoid smoking and alcohol or coffee consumption 30 minutes before measuring your blood pressure. • Rest for five minutes before measurement. • Lean back and sit comfortably. • Maintain arm at the level of your heart.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 32,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_33_chunk_135",
+        "text": "26 Diagnosis and management for patients with hypertension • Before measuring your blood pressure, try to sit comfortably without drinking coffee, alcohol or smoking for at least 30 minutes. • Caffeine, alcohol and nicotine can cause adrenaline secretions which raise your blood pressure and pulse rate. • Lean back and rest for five minutes before measuring your blood pressure. • Caffeine, alcohol and nicotine can activate the sympathetic nervous system, causing adrenaline secretion. This causes vascular contraction, higher pulse rate and increased blood pressure. Patient education",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 33,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_33_chunk_136",
+        "text": "James, Paul A., et al. 2014 evidence-based guideline for the management of high blood pressure in adults: report from the panel members appointed to the Eighth Joint National Committee (JNC 8). JAMA, 2014, 311.5: 507-520.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 33,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2222793698310852
+        }
+    },
+    {
+        "chunk_id": "sample_page_33_chunk_137",
+        "text": "Professional information Measuring your blood pressure • Avoid smoking and alcohol or coffee consumption 30 minutes before measuring your blood pressure. • Rest for five minutes before measurement. • Lean back and sit comfortably. • Maintain arm at the level of your heart.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 33,
+            "section": "REFERENCE:",
+            "chunk_index": 2,
+            "boundary_percentile": 75,
+            "similarity_distance_threshold": 0.2222793698310852
+        }
+    },
+    {
+        "chunk_id": "sample_page_34_chunk_138",
+        "text": "27 Diagnosis and management for patients with hypertension Drug therapy • Hypertension is manageable and controllable, but not curable. • You need to take your medication as prescribed, every day, regularly. • Practicing a healthy lifestyle should be combined with taking medication. • Consult your physician if you have any side-effects from the medication.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 34,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_35_chunk_139",
+        "text": "28 Diagnosis and management for patients with hypertension Patient education • Although a healthy lifestyle helps control blood pressure, most patients still need to take medication. • The effect of antihypertensive medication is gradual, so it may take time to see results. • Combining a healthy diet and physical activity with daily medication is important. • Different antihypertensive medications have different side-effects and it is important to know the most common side-effects of the medication you are taking. • If you think you are experiencing side-effects, consult your doctor.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 35,
+            "section": "FOR PHYSICIANS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_35_chunk_140",
+        "text": "National Institutes of Health, and National Heart, Lung, and Blood Institute. Your guide to lowering blood pressure. NIH publication, 2003, 03-5232 Drug therapy • Hypertension is manageable and controllable, but not curable. • You need to take your medication as prescribed, every day, regularly. • Practicing a healthy lifestyle should be combined with taking medication. • Consult your physician if you have any side-effects from the medication.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 35,
+            "section": "REFERENCE:",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    },
+    {
+        "chunk_id": "sample_page_36_chunk_141",
+        "text": "29 Diagnosis and management for patients with hypertension Take-home message Diagnosis and management • Hypertension is mostly asymptomatic. • Hypertension management prevents complications. • Healthy lifestyle is crucial in managing high blood pressure. • Take your medication as prescribed, every day, regularly. • Patients should consult their physician before starting or discontinuing medication.",
+        "metadata": {
+            "source": "sample.pdf",
+            "page": 36,
+            "section": "FOR PATIENTS",
+            "chunk_index": 1,
+            "boundary_percentile": 75
+        }
+    }
+]
