@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Healthcare RAG Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- Header -->
+        <header class="app-header">
+            <div class="brand">
+                <h1>MediRAG</h1>
+                <p>Healthcare Knowledge Assistant</p>
+            </div>
+
+            <div class="status">
+                <span class="status-indicator"></span>
+                <span>AI Assistant Online</span>
+            </div>
+        </header>
+
+        <!-- Chat Section -->
+        <main class="chat-container">
+
+            <div class="welcome-section">
+                <h2>How can I help you today?</h2>
+                <p>
+                    Ask questions about hypertension based on
+                    the medical document in my knowledge base.
+                </p>
+            </div>
+
+            <!-- Suggested Questions -->
+            <div class="suggestions">
+                <button class="suggestion-btn">
+                    What is hypertension?
+                </button>
+
+                <button class="suggestion-btn">
+                    What are its symptoms?
+                </button>
+
+                <button class="suggestion-btn">
+                    How can hypertension be managed?
+                </button>
+            </div>
+
+            <!-- Messages will appear here -->
+            <div id="chat-messages" class="chat-messages"></div>
+
+            <!-- Input Area -->
+            <div class="chat-input-container">
+
+                <textarea
+                    id="user-input"
+                    placeholder="Ask your healthcare question..."
+                    rows="1"
+                ></textarea>
+
+                <button id="send-btn">
+                    Send
+                </button>
+
+            </div>
+
+            <p class="disclaimer">
+                This assistant provides information from its knowledge base.
+                It is not a substitute for professional medical advice.
+            </p>
+
+        </main>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

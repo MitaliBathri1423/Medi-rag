@@ -1,0 +1,7 @@
+google-genai
+chromadb
+fastapi
+pymupdf
+python-dotenv
+uvicorn
+langchain-text-splitters

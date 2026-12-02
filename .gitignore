@@ -6,3 +6,27 @@ __pycache__/
 chromadb/
 .vscode/
 .idea/
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables and secrets
+.env
+.env.*
+
+# IDE files
+.vscode/
+
+# ChromaDB generated database
+chromadb/
+
+# Operating system files
+.DS_Store
+Thumbs.db

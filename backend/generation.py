@@ -24,7 +24,7 @@ GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
 if not GEMINI_API_KEY:
     raise ValueError("GEMINI_API_KEY not found in .env")
 
-GENERATION_MODEL = "gemini-3.1-flash-lite"
+GENERATION_MODEL = "gemini-3.5-flash-lite"
 
 
 # --------------------------------------------------
@@ -243,3 +243,5 @@ if __name__ == "__main__":
         except Exception as error:
 
             print("\nError:", error)
+
+
