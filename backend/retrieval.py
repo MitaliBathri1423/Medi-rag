@@ -30,6 +30,9 @@ COLLECTION_NAME = "hypertension_manual"
 
 TOP_K = 5
 
+# NEW: Maximum allowed cosine distance
+MAX_COSINE_DISTANCE = 0.40
+
 
 # --------------------------------------------------
 # 2. INITIALIZE GEMINI
@@ -112,7 +115,30 @@ def retrieve_chunks(query: str, top_k: int = TOP_K):
 
 
 # --------------------------------------------------
-# 6. DISPLAY RETRIEVED RESULTS
+# 6. CHECK QUERY RELEVANCE (NEW)
+# --------------------------------------------------
+
+def is_query_relevant(retrieved_chunks):
+
+    if not retrieved_chunks:
+        return False
+
+    # Lowest distance = most similar retrieved chunk
+    best_distance = min(
+        chunk["distance"]
+        for chunk in retrieved_chunks
+    )
+
+    print("\nBest cosine distance:", round(best_distance, 4))
+
+    if best_distance > MAX_COSINE_DISTANCE:
+        return False
+
+    return True
+
+
+# --------------------------------------------------
+# 7. DISPLAY RETRIEVED RESULTS
 # --------------------------------------------------
 
 def display_results(results):
@@ -138,7 +164,7 @@ def display_results(results):
 
 
 # --------------------------------------------------
-# 7. MAIN EXECUTION
+# 8. MAIN EXECUTION
 # --------------------------------------------------
 
 if __name__ == "__main__":
@@ -147,4 +173,13 @@ if __name__ == "__main__":
 
     results = retrieve_chunks(user_query)
 
-    display_results(results)
+    if is_query_relevant(results):
+
+        print("\nQuery is relevant to the knowledge base.")
+
+        display_results(results)
+
+    else:
+
+        print("\nSorry, this question appears to be outside "
+              "the scope of the hypertension knowledge base.")

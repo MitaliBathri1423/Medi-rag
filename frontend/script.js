@@ -140,15 +140,15 @@ async function sendMessage() {
         // Display generated answer
         addMessage(response.answer, "bot");
 
-        // Display retrieved source pages
-        if (response.sources && response.sources.length > 0) {
+        // // Display retrieved source pages
+        // if (response.sources && response.sources.length > 0) {
 
-            addMessage(
-                "Source Pages: " + response.sources.join(", "),
-                "sources"
-            );
+        //     addMessage(
+        //         "Source Pages: " + response.sources.join(", "),
+        //         "sources"
+        //     );
 
-        }
+        // }
 
     } catch (error) {
 

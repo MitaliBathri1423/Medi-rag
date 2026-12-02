@@ -1,12 +1,13 @@
-
+ 
 import time
 import os
+import re
 from pathlib import Path
 
 from dotenv import load_dotenv
 from google import genai
 
-from retrieval import retrieve_chunks
+from retrieval import retrieve_chunks, is_query_relevant
 
 
 # --------------------------------------------------
@@ -54,14 +55,19 @@ Follow these rules strictly:
    or medical information.
 4. If the context does not contain enough information,
    clearly state that the provided document does not
-   contain sufficient information.
-5. Explain information in clear, simple language.
-6. Organize answers using bullet points when useful.
-7. Cite the source page after relevant statements
+   contain sufficient information to answer the question.
+5. If the user asks for recent or future information,
+   such as 2026 guidelines, do not assume that older
+   references provide current recommendations.
+6. Do not treat a reference or citation title as proof
+   that the retrieved document contains the full guideline.
+7. Explain information in clear, simple language.
+8. Organize answers using bullet points when useful.
+9. Cite the source page after relevant statements
    using the format [Page X].
-8. Only cite page numbers present in the retrieved context.
-9. Do not provide personal diagnoses or prescribe medication.
-10. Do not change the meaning of the source material.
+10. Only cite page numbers present in the retrieved context.
+11. Do not provide personal diagnoses or prescribe medication.
+12. Do not change the meaning of the source material.
 """
 
 
@@ -98,14 +104,21 @@ def generate_with_retry(prompt, max_retries=3):
 
         except Exception as error:
 
-            error_message = str(error)
+            error_message = str(error).upper()
 
-            print(f"API Error: {error_message}", flush=True)
+            print(f"API Error: {error}", flush=True)
 
-            is_temporary_error = (
-                "503" in error_message
-                or "UNAVAILABLE" in error_message
-                or "504" in error_message
+            is_temporary_error = any(
+                error_code in error_message
+                for error_code in [
+                    "429",
+                    "RESOURCE_EXHAUSTED",
+                    "500",
+                    "INTERNAL",
+                    "503",
+                    "UNAVAILABLE",
+                    "504"
+                ]
             )
 
             if not is_temporary_error or attempt == max_retries - 1:
@@ -158,17 +171,72 @@ User Question:
 {question}
 
 Generate a clear answer based only on the retrieved context.
-Include source page citations.
+
+Before answering, check whether the retrieved context
+actually contains enough information to answer the question.
+
+If the information is missing, incomplete, outdated,
+or does not support the requested answer, clearly say
+that the provided document does not contain sufficient
+information.
+
+Include source page citations for factual statements.
 """
 
     return prompt
 
 
 # --------------------------------------------------
-# 6. GENERATE ANSWER
+# 6. DETECT GREETINGS
+# --------------------------------------------------
+
+def detect_greeting(question):
+
+    normalized_question = question.lower().strip()
+
+    normalized_question = re.sub(
+        r"[^\w\s]",
+        "",
+        normalized_question
+    )
+
+    greeting_patterns = [
+        r"^(hi+|hello+|hey+)$",
+        r"^(good morning|good afternoon|good evening)$",
+        r"^(hi+ there|hello there|hey there)$",
+        r"^(hii+|heyy+)$"
+    ]
+
+    for pattern in greeting_patterns:
+
+        if re.fullmatch(pattern, normalized_question):
+            return True
+
+    return False
+
+
+# --------------------------------------------------
+# 7. GENERATE ANSWER
 # --------------------------------------------------
 
 def generate_answer(question):
+
+    question = question.strip()
+
+    # STEP 1: Check whether the input is a simple greeting
+
+    if detect_greeting(question):
+
+        return {
+            "answer": (
+                "Hello! Welcome to MediRAG. "
+                "I'm here to help you with questions "
+                "about hypertension. What would you like to know?"
+            ),
+            "sources": []
+        }
+
+    # STEP 2: Generate query embedding and retrieve chunks
 
     print("\n[1] Generating query embedding...", flush=True)
 
@@ -176,23 +244,44 @@ def generate_answer(question):
 
     print("[2] Retrieved chunks successfully.", flush=True)
 
-    if not retrieved_chunks:
+    # STEP 3: Check retrieval relevance
+
+    print("[3] Checking query relevance...", flush=True)
+
+    if not is_query_relevant(retrieved_chunks):
+
+        print(
+            "Query rejected: Outside knowledge base scope.",
+            flush=True
+        )
+
         return {
-            "answer": "No relevant information was found in the document.",
+            "answer": (
+                "I'm sorry, but I can only answer questions "
+                "related to hypertension using the provided "
+                "healthcare document. Please ask a relevant question."
+            ),
             "sources": []
         }
 
-    print("[3] Building prompt...", flush=True)
+    print("Query is relevant.", flush=True)
+
+    # STEP 4: Build prompt
+
+    print("[4] Building prompt...", flush=True)
 
     prompt = build_prompt(question, retrieved_chunks)
 
-    print("[4] Sending request to Gemini...", flush=True)
+    # STEP 5: Generate answer using Gemini
+
+    print("[5] Sending request to Gemini...", flush=True)
 
     answer = generate_with_retry(prompt)
 
-    print("[5] Gemini response received.", flush=True)
+    print("[6] Gemini response received.", flush=True)
 
-    # Extract unique source pages from retrieved chunks
+    # STEP 6: Extract unique source pages
+
     sources = sorted({
         chunk["metadata"].get("page")
         for chunk in retrieved_chunks
@@ -206,7 +295,7 @@ def generate_answer(question):
 
 
 # --------------------------------------------------
-# 7. MAIN EXECUTION
+# 8. MAIN EXECUTION
 # --------------------------------------------------
 
 if __name__ == "__main__":
@@ -243,5 +332,3 @@ if __name__ == "__main__":
         except Exception as error:
 
             print("\nError:", error)
-
-
