@@ -3,7 +3,7 @@ venv/
 .venv/
 __pycache__/
 *.pyc
-chromadb/
+/chromadb/
 .vscode/
 .idea/
 
@@ -25,7 +25,7 @@ __pycache__/
 .vscode/
 
 # ChromaDB generated database
-chromadb/
+/chromadb/
 
 # Operating system files
 .DS_Store

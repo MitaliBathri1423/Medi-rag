@@ -17,7 +17,13 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 ENV_PATH = BASE_DIR / ".env"
 
 BACKEND_DIR = Path(__file__).resolve().parent
-CHROMA_PATH = BACKEND_DIR / "chromadb"
+
+CHROMA_PATH = Path(
+    os.getenv(
+        "CHROMA_PATH",
+        str(BACKEND_DIR / "chromadb")
+    )
+)
 
 load_dotenv(dotenv_path=ENV_PATH, override=True)
 
