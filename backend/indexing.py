@@ -16,9 +16,11 @@ from google.genai import types
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
+BACKEND_DIR = Path(__file__).resolve().parent
+
 ENV_PATH = BASE_DIR / ".env"
 CHUNKS_PATH = BASE_DIR / "data" / "chunks.json"
-CHROMA_PATH = BASE_DIR / "chromadb"
+CHROMA_PATH = BACKEND_DIR / "chromadb"
 
 load_dotenv(ENV_PATH, override=True)
 

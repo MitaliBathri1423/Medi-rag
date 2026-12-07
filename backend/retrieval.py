@@ -15,7 +15,9 @@ from google.genai import types
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 ENV_PATH = BASE_DIR / ".env"
-CHROMA_PATH = BASE_DIR / "chromadb"
+
+BACKEND_DIR = Path(__file__).resolve().parent
+CHROMA_PATH = BACKEND_DIR / "chromadb"
 
 load_dotenv(dotenv_path=ENV_PATH, override=True)
 
